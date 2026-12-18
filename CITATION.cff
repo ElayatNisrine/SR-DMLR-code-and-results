@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "SR-DMLR and blockaudit: code and results"
+authors:
+  - family-names: "El Ayat"
+    given-names: "Nisrine"
+    orcid: "https://orcid.org/0009-0005-2581-9025"
+    affiliation: "ELITT-Lab, Higher School of Technology, Abdelmalek Essaadi University, Tetouan, Morocco"
+  - family-names: "Boutalline"
+    given-names: "Mohammed"
+    affiliation: "ELITT-Lab, Higher School of Technology, Abdelmalek Essaadi University, Tetouan, Morocco"
+  - family-names: "Marzouki"
+    given-names: "Faouzi"
+    affiliation: "ELITT-Lab, Higher School of Technology, Abdelmalek Essaadi University, Tetouan, Morocco"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Provenance-free block-wise auditing of membership leakage in synthetic biomedical cohorts with zero participant overlap"
+  authors:
+    - family-names: "El Ayat"
+      given-names: "Nisrine"
+    - family-names: "Boutalline"
+      given-names: "Mohammed"
+    - family-names: "Marzouki"
+      given-names: "Faouzi"

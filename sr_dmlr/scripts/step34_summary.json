@@ -1,0 +1,24 @@
+{
+ "SR-DMLR": {
+  "per_site_mean": 0.704,
+  "pooled": 0.697
+ },
+ "SMOTE-only": {
+  "per_site_mean": 0.645,
+  "pooled": 0.675,
+  "delta_SRDMLR_minus": 0.059,
+  "wins": 16,
+  "p_wilcoxon": 0.006
+ },
+ "Concatenation": {
+  "per_site_mean": 0.623,
+  "pooled": 0.645,
+  "delta_SRDMLR_minus": 0.082,
+  "wins": 18,
+  "p_wilcoxon": 0.001
+ },
+ "Real": {
+  "per_site_mean": 0.731,
+  "pooled": 0.749
+ }
+}

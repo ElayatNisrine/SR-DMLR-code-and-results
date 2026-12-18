@@ -1,0 +1,44 @@
+{
+  "name": "SR-DMLR synthetic zero-overlap ASD cohort (version 2, every block generated)",
+  "created": "2026-12-15",
+  "n_records": 250,
+  "n_ASD": 115,
+  "n_TD": 135,
+  "space": "24-dimensional latent space of the SR-DMLR encoder (not original features)",
+  "blocks": {
+    "z_c (8)": "connectivity; class-conditional Gaussian (full covariance) fitted on ABIDE-I training latents; carries the diagnosis",
+    "z_b (8)": "facial; class-conditional Gaussian per emotion (Ledoit-Wolf covariance) fitted on training-image latents; carries the emotion label",
+    "z_x (8)": "physiological; class-conditional Gaussian per engagement condition (Ledoit-Wolf) fitted on training Engagnition latents; carries the condition"
+  },
+  "no_real_codes": "no block of any record is a copy of a real latent code; images, embeddings and real codes are not distributed",
+  "linkage": "the three blocks of a record are independent: no participant contributed all three modalities, so the cohort carries no cross-modal information",
+  "protocol": "seed 0; ABIDE-I 70/30 split; ASD Emotions 2/3-1/3 grouped split; Engagnition 70/30 split; preprocessing fitted on training parts only",
+  "block_wise_membership_audit_AUROC": {
+    "z_c": {
+      "DCR": 0.482,
+      "kNN5": 0.494,
+      "DOMIAS": 0.562
+    },
+    "z_b_generated": {
+      "DCR": 0.462,
+      "kNN5": 0.434,
+      "DOMIAS": 0.508
+    },
+    "z_x_generated": {
+      "DCR": 0.63,
+      "kNN5": 0.679,
+      "DOMIAS": 0.457
+    }
+  },
+  "audit_note": "members = training participants or images of each source; non-members and DOMIAS reference = halves of its held-out part; 0.5 = no membership signal; z_x rests on 9 members and 9 non-members, so its AUROC is very noisy (this seed DCR 0.63; mean over 30 seeds 0.59, 2.5-97.5th percentiles 0.39-0.74)",
+  "intended_use": [
+    "benchmarking pipelines without access to real records",
+    "teaching and testing block-wise privacy audits"
+  ],
+  "not_suitable_for": [
+    "learning links between modalities",
+    "clinical conclusions",
+    "severity modelling"
+  ],
+  "residual_risk": "the encoder is trained without differential privacy; density-based attacks retain a weak signal on z_c (DOMIAS about 0.57-0.61)"
+}
