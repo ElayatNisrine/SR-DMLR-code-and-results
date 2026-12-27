@@ -1,6 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the article below."
+message: "If you use this code, please cite it as below."
 title: "SR-DMLR and blockaudit: code and results"
+version: "0.3.0"
+date-released: "2026-12-27"
 authors:
   - family-names: "El Ayat"
     given-names: "Nisrine"
@@ -13,13 +15,5 @@ authors:
     given-names: "Faouzi"
     affiliation: "ELITT-Lab, Higher School of Technology, Abdelmalek Essaadi University, Tetouan, Morocco"
 license: MIT
-preferred-citation:
-  type: article
-  title: "Provenance-free block-wise auditing of membership leakage in synthetic biomedical cohorts with zero participant overlap"
-  authors:
-    - family-names: "El Ayat"
-      given-names: "Nisrine"
-    - family-names: "Boutalline"
-      given-names: "Mohammed"
-    - family-names: "Marzouki"
-      given-names: "Faouzi"
+doi: "10.5281/zenodo.25399694"
+repository-code: "https://github.com/ElayatNisrine/SR-DMLR-code-and-results"

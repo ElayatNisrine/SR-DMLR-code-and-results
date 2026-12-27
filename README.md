@@ -1,8 +1,10 @@
 # SR-DMLR: code and results
 
-Code, aggregated results, and the `blockaudit` package for the article
-"Provenance-free block-wise auditing of membership leakage in synthetic biomedical cohorts with zero participant overlap"
+Code, aggregated results, and the `blockaudit` package accompanying an article under review
 (Nisrine El Ayat, Mohammed Boutalline and Faouzi Marzouki).
+
+Repository: https://github.com/ElayatNisrine/SR-DMLR-code-and-results  
+
 
 ## Contents
 - `sr_dmlr/scripts/` : full pipeline (feature extraction, tripartite VAE, synthesis, evaluation, audits, controls).

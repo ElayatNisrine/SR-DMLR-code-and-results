@@ -7,6 +7,7 @@ sur chaque bloc et sur le profil complet, et signale l'écart.
 """
 from .attacks import dcr_auroc, knn_auroc, domias_auroc, run_attacks
 from .audit import BlockAudit, audit_blocks
+from .localise import group_columns, localisation_audit
 
-__all__ = ["dcr_auroc", "knn_auroc", "domias_auroc", "run_attacks", "BlockAudit", "audit_blocks"]
-__version__ = "0.2.1"
+__all__ = ["dcr_auroc", "knn_auroc", "domias_auroc", "run_attacks", "BlockAudit", "audit_blocks", "group_columns", "localisation_audit"]
+__version__ = "0.3.0"

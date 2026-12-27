@@ -1,0 +1,121 @@
+dataset,seed,scenario,d,p,col_acc,set_acc,matched,oracle
+pima,0,SMOTE (leak),8,24,0.5,0.75,False,True
+pima,0,Gaussian (no leak),8,24,0.125,0.5,False,False
+pima,1,SMOTE (leak),8,24,0.125,0.5,False,True
+pima,1,Gaussian (no leak),8,24,0.125,0.25,False,False
+pima,2,SMOTE (leak),8,24,0.375,0.375,False,True
+pima,2,Gaussian (no leak),8,24,0.0,0.625,False,True
+pima,3,SMOTE (leak),8,24,0.25,0.375,False,True
+pima,3,Gaussian (no leak),8,24,0.25,0.375,False,False
+pima,4,SMOTE (leak),8,24,0.375,0.625,True,True
+pima,4,Gaussian (no leak),8,24,0.0,0.5,True,False
+pima,5,SMOTE (leak),8,24,0.25,0.5,False,True
+pima,5,Gaussian (no leak),8,24,0.25,0.625,False,False
+pima,6,SMOTE (leak),8,24,0.25,0.375,False,True
+pima,6,Gaussian (no leak),8,24,0.125,0.5,False,False
+pima,7,SMOTE (leak),8,24,0.75,0.75,True,True
+pima,7,Gaussian (no leak),8,24,0.125,0.5,False,False
+pima,8,SMOTE (leak),8,24,0.25,0.5,False,True
+pima,8,Gaussian (no leak),8,24,0.375,0.5,False,False
+pima,9,SMOTE (leak),8,24,0.5,0.5,False,True
+pima,9,Gaussian (no leak),8,24,0.0,0.5,False,False
+pima,10,SMOTE (leak),8,24,0.5,0.5,False,True
+pima,10,Gaussian (no leak),8,24,0.25,0.625,False,False
+pima,11,SMOTE (leak),8,24,0.5,0.625,False,True
+pima,11,Gaussian (no leak),8,24,0.125,0.75,False,False
+pima,12,SMOTE (leak),8,24,0.25,0.375,False,True
+pima,12,Gaussian (no leak),8,24,0.25,0.375,False,False
+pima,13,SMOTE (leak),8,24,0.375,0.625,False,True
+pima,13,Gaussian (no leak),8,24,0.125,0.75,False,False
+pima,14,SMOTE (leak),8,24,0.375,0.375,False,True
+pima,14,Gaussian (no leak),8,24,0.25,0.5,False,False
+pima,15,SMOTE (leak),8,24,0.5,0.625,False,True
+pima,15,Gaussian (no leak),8,24,0.0,0.5,False,False
+pima,16,SMOTE (leak),8,24,0.125,0.5,False,True
+pima,16,Gaussian (no leak),8,24,0.125,0.625,False,False
+pima,17,SMOTE (leak),8,24,0.125,0.25,False,True
+pima,17,Gaussian (no leak),8,24,0.25,0.625,False,False
+pima,18,SMOTE (leak),8,24,0.25,0.5,False,True
+pima,18,Gaussian (no leak),8,24,0.0,0.625,False,False
+pima,19,SMOTE (leak),8,24,0.125,0.625,True,True
+pima,19,Gaussian (no leak),8,24,0.125,0.25,False,False
+wdbc,0,SMOTE (leak),8,24,0.25,0.5,False,True
+wdbc,0,Gaussian (no leak),8,24,0.25,0.5,False,False
+wdbc,1,SMOTE (leak),8,24,0.25,0.625,False,True
+wdbc,1,Gaussian (no leak),8,24,0.25,0.375,False,False
+wdbc,2,SMOTE (leak),8,24,0.25,0.375,False,True
+wdbc,2,Gaussian (no leak),8,24,0.125,0.5,False,False
+wdbc,3,SMOTE (leak),8,24,0.625,0.625,False,True
+wdbc,3,Gaussian (no leak),8,24,0.25,0.375,False,False
+wdbc,4,SMOTE (leak),8,24,0.5,0.5,False,True
+wdbc,4,Gaussian (no leak),8,24,0.125,0.375,False,False
+wdbc,5,SMOTE (leak),8,24,0.375,0.5,True,True
+wdbc,5,Gaussian (no leak),8,24,0.375,0.625,True,True
+wdbc,6,SMOTE (leak),8,24,0.25,0.5,False,True
+wdbc,6,Gaussian (no leak),8,24,0.375,0.625,False,False
+wdbc,7,SMOTE (leak),8,24,0.125,0.125,False,True
+wdbc,7,Gaussian (no leak),8,24,0.5,0.5,False,False
+wdbc,8,SMOTE (leak),8,24,0.375,0.5,False,True
+wdbc,8,Gaussian (no leak),8,24,0.5,0.75,False,False
+wdbc,9,SMOTE (leak),8,24,0.25,0.25,False,True
+wdbc,9,Gaussian (no leak),8,24,0.25,0.375,False,False
+wdbc,10,SMOTE (leak),8,24,0.25,0.5,False,True
+wdbc,10,Gaussian (no leak),8,24,0.375,0.75,False,False
+wdbc,11,SMOTE (leak),8,24,0.375,0.625,False,True
+wdbc,11,Gaussian (no leak),8,24,0.625,0.625,False,False
+wdbc,12,SMOTE (leak),8,24,0.375,0.5,False,True
+wdbc,12,Gaussian (no leak),8,24,0.25,0.25,False,False
+wdbc,13,SMOTE (leak),8,24,0.375,0.5,False,True
+wdbc,13,Gaussian (no leak),8,24,0.375,0.625,False,False
+wdbc,14,SMOTE (leak),8,24,0.25,0.375,True,True
+wdbc,14,Gaussian (no leak),8,24,0.25,0.375,False,False
+wdbc,15,SMOTE (leak),8,24,0.375,0.5,False,True
+wdbc,15,Gaussian (no leak),8,24,0.25,0.375,False,False
+wdbc,16,SMOTE (leak),8,24,0.5,0.625,False,True
+wdbc,16,Gaussian (no leak),8,24,0.125,0.625,False,False
+wdbc,17,SMOTE (leak),8,24,0.375,0.375,False,True
+wdbc,17,Gaussian (no leak),8,24,0.5,0.625,False,False
+wdbc,18,SMOTE (leak),8,24,0.375,0.5,False,True
+wdbc,18,Gaussian (no leak),8,24,0.375,0.625,False,False
+wdbc,19,SMOTE (leak),8,24,0.5,0.625,True,True
+wdbc,19,Gaussian (no leak),8,24,0.375,0.5,False,True
+saheart,0,SMOTE (leak),8,24,0.5,0.875,False,True
+saheart,0,Gaussian (no leak),8,24,0.25,0.625,False,False
+saheart,1,SMOTE (leak),8,24,0.25,0.5,False,True
+saheart,1,Gaussian (no leak),8,24,0.375,0.5,False,False
+saheart,2,SMOTE (leak),8,24,0.125,0.25,False,True
+saheart,2,Gaussian (no leak),8,24,0.25,0.625,False,False
+saheart,3,SMOTE (leak),8,24,0.25,0.5,False,True
+saheart,3,Gaussian (no leak),8,24,0.125,0.625,False,False
+saheart,4,SMOTE (leak),8,24,0.375,0.5,False,True
+saheart,4,Gaussian (no leak),8,24,0.25,0.375,False,False
+saheart,5,SMOTE (leak),8,24,0.25,0.5,False,True
+saheart,5,Gaussian (no leak),8,24,0.25,0.625,False,False
+saheart,6,SMOTE (leak),8,24,0.0,0.375,False,True
+saheart,6,Gaussian (no leak),8,24,0.375,0.625,False,False
+saheart,7,SMOTE (leak),8,24,0.25,0.5,False,True
+saheart,7,Gaussian (no leak),8,24,0.0,0.375,False,False
+saheart,8,SMOTE (leak),8,24,0.125,0.5,False,True
+saheart,8,Gaussian (no leak),8,24,0.25,0.625,False,False
+saheart,9,SMOTE (leak),8,24,0.0,0.375,True,True
+saheart,9,Gaussian (no leak),8,24,0.375,0.75,False,False
+saheart,10,SMOTE (leak),8,24,0.25,0.375,False,True
+saheart,10,Gaussian (no leak),8,24,0.125,0.375,False,False
+saheart,11,SMOTE (leak),8,24,0.125,0.375,False,True
+saheart,11,Gaussian (no leak),8,24,0.25,0.625,False,False
+saheart,12,SMOTE (leak),8,24,0.375,0.625,False,True
+saheart,12,Gaussian (no leak),8,24,0.25,0.5,False,False
+saheart,13,SMOTE (leak),8,24,0.625,0.875,False,True
+saheart,13,Gaussian (no leak),8,24,0.125,0.375,False,False
+saheart,14,SMOTE (leak),8,24,0.125,0.25,False,True
+saheart,14,Gaussian (no leak),8,24,0.25,0.5,False,False
+saheart,15,SMOTE (leak),8,24,0.125,0.75,False,True
+saheart,15,Gaussian (no leak),8,24,0.125,0.625,False,False
+saheart,16,SMOTE (leak),8,24,0.125,0.375,False,True
+saheart,16,Gaussian (no leak),8,24,0.375,0.625,False,False
+saheart,17,SMOTE (leak),8,24,0.25,0.625,False,True
+saheart,17,Gaussian (no leak),8,24,0.25,0.375,False,False
+saheart,18,SMOTE (leak),8,24,0.125,0.5,False,True
+saheart,18,Gaussian (no leak),8,24,0.25,0.75,True,False
+saheart,19,SMOTE (leak),8,24,0.25,0.5,False,True
+saheart,19,Gaussian (no leak),8,24,0.25,0.5,False,False
